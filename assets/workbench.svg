@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="258" viewBox="0 0 1000 258" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">ZGMFX01A</title>
+  <desc id="desc">Backend developer and independent software maker. An open book floats above a stack of circuits between a terminal and a battery.</desc>
+  <style>
+    :root { --floor:#eef4ff; --ink:#14294d; --sub:#314c73; --edge:#cfddf3; --wire:#759cdc; --mist:.27; --glow:#4067eb; --signal:#1853a7 }
+    @media (prefers-color-scheme:dark) {
+      :root { --floor:#0c1426; --ink:#f2f7ff; --sub:#b9cdec; --edge:#263750; --wire:#5989d5; --mist:.46; --glow:#8abfff; --signal:#b4fcff }
+    }
+    .trace { animation:travel 9s linear infinite; stroke-dasharray:32 482; stroke:var(--glow); stroke-width:2 }
+    .float { animation:drift 6s ease-in-out infinite }
+    .beacon { animation:pulse 3.5s ease-in-out infinite }
+    @keyframes travel { to { stroke-dashoffset:-514 } }
+    @keyframes drift { 50% { transform:translateY(-6px) } }
+    @keyframes pulse { 50% { opacity:.36 } }
+    .name { font: bold 78px 'Segoe UI',Arial,sans-serif; letter-spacing:-2px }
+    .role { font: 500 26px 'Segoe UI',Arial,sans-serif }
+    @media (max-width:540px) {
+      .name { font-size:92px }
+      .role { font-size:38px }
+      .art { transform:translateX(44px) }
+    }
+    @media (prefers-reduced-motion:reduce) { .float,.trace,.beacon { animation:none } }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect x="1" y="1" width="998" height="256" rx="24"/></clipPath>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.25" fill="var(--wire)"/></pattern>
+    <radialGradient id="blue"><stop stop-color="#477bff"/><stop offset="1" stop-color="#477bff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="violet"><stop stop-color="#9061ff"/><stop offset="1" stop-color="#9061ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="plate" x2="1" y2=".3"><stop stop-color="#193166"/><stop offset=".5" stop-color="#294fa0"/><stop offset="1" stop-color="#664fd4"/></linearGradient>
+    <linearGradient id="face" x2=".85" y2="1"><stop stop-color="#589bff"/><stop offset=".5" stop-color="#355be2"/><stop offset="1" stop-color="#47319c"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#86f5ff"/><stop offset=".5" stop-color="#bfd8ff"/><stop offset="1" stop-color="#c09aff"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2=".85"><stop stop-color="#294a83"/><stop offset="1" stop-color="#0a1732"/></linearGradient>
+    <path id="layer" d="M-112 -5 -12 -55 Q0 -61 12 -55 L112 -5 Q124 1 112 8 L12 59 Q0 65 -12 59 L-112 8 Q-124 1 -112 -5Z"/>
+    <path id="leads" d="M488 70H533L720 163M538 203H558L719 112M807 120L971 38H1040M807 164L947 234H1062M555 253L784 139L1034 14"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="258" fill="var(--floor)"/>
+    <g opacity="var(--mist)">
+      <ellipse cx="704" cy="146" rx="376" ry="260" fill="url(#blue)"/>
+      <ellipse cx="920" cy="45" rx="218" ry="214" fill="url(#violet)"/>
+      <rect x="474" width="600" height="258" fill="url(#dots)" opacity=".67"/>
+    </g>
+    <g class="art">
+      <g stroke="var(--wire)" stroke-width="1.5" opacity=".53">
+        <use href="#leads"/>
+        <path d="M483 34H570L772 135L1024 261M500 226H550L787 108L1030 230M591 0L827 118H1020M667 271L930 139H1010M655 6L775 66L929 -11"/>
+      </g>
+      <use href="#leads" class="trace"/>
+      <g fill="var(--glow)">
+        <circle cx="533" cy="70" r="3.5"/><circle cx="558" cy="203" r="3.5"/><circle cx="570" cy="34" r="3.5"/>
+        <circle cx="930" cy="139" r="4"/><circle cx="933" cy="57" r="3.5"/>
+        <path d="M625 44l3 9 9 3-9 3-3 9-3-9-9-3 9-3ZM839 16l3 9 9 3-9 3-3 9-3-9-9-3 9-3ZM687 198l3 9 9 3-9 3-3 9-3-9-9-3 9-3Z" class="beacon"/>
+      </g>
+      <g transform="translate(753 160)" stroke-width="2">
+        <ellipse cy="22" rx="186" ry="85" fill="url(#blue)"/>
+        <use href="#layer" y="9" fill="#142d63" stroke="#5080c7"/>
+        <use href="#layer" fill="url(#plate)" stroke="url(#edge)"/>
+        <use href="#layer" y="-16" fill="#183564" stroke="#89b3ff"/>
+        <use href="#layer" y="-23" fill="url(#plate)" stroke="url(#edge)"/>
+        <g class="float">
+          <use href="#layer" y="-43" fill="#192972" stroke="#9f94fd"/>
+          <use href="#layer" y="-50" fill="url(#face)" stroke="url(#edge)" stroke-width="3"/>
+          <path d="M-65 -78Q-35 -78 0 -53V-3Q-32 -27 -65 -28Z" fill="#d0e7ff"/>
+          <path d="M65 -78Q35 -78 0 -53V-3Q32 -27 65 -28Z" fill="#fff"/>
+          <path d="M-57 -87Q-24 -84 0 -60V-10Q-28 -33 -57 -35Z" fill="#fff"/>
+          <path d="M57 -87Q24 -84 0 -60V-10Q28 -33 57 -35Z" fill="#bcd7ff"/>
+          <path d="M0 -60V-10" stroke="#90b8ff"/>
+          <path d="M-47 -70Q-30 -67 -13 -54M-47 -57Q-30 -54 -20 -46" stroke="#8ab2ff" stroke-linecap="round" stroke-width="4"/>
+          <g stroke="var(--signal)" stroke-width="5.5" stroke-linecap="round">
+            <path d="M-30 -111Q0 -137 30 -111" class="beacon"/>
+            <path d="M-17 -98Q0 -113 17 -98"/>
+          </g>
+          <circle cy="-85" r="5.5" fill="#77f7ea"/>
+        </g>
+      </g>
+      <g transform="translate(543 104) skewY(-10)">
+        <rect y="6" width="104" height="77" rx="13" fill="#152858" stroke="#6497ff" stroke-width="2"/>
+        <rect width="104" height="77" rx="13" fill="url(#glass)" stroke="url(#edge)" stroke-width="2"/>
+        <circle cx="15" cy="14" r="3" fill="#85c6ff"/><circle cx="26" cy="14" r="3" fill="#b09aff"/>
+        <path d="M1 26H103" stroke="#5877ae"/>
+        <path d="M21 41L33 51L21 61M44 61H65" stroke="#8cebff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="translate(845 133) skewY(10)">
+        <rect y="5" width="91" height="60" rx="14" fill="#152858" stroke="#678dee" stroke-width="2"/>
+        <rect width="91" height="60" rx="14" fill="url(#glass)" stroke="url(#edge)" stroke-width="2"/>
+        <rect x="18" y="16" width="51" height="28" rx="6" stroke="#75efdd" stroke-width="3"/>
+        <path d="M75 26V34" stroke="#75efdd" stroke-width="4" stroke-linecap="round"/>
+        <path d="M25 23H33V37H25ZM37 23H45V37H37ZM49 23H57V37H49Z" fill="#75efdd" class="beacon"/>
+      </g>
+    </g>
+    <text x="52" y="112" fill="var(--ink)" class="name">ZGMFX01A</text>
+    <g class="role" fill="var(--sub)">
+      <text x="56" y="164">Backend developer</text>
+      <text x="56" y="208">Independent software maker</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="256" rx="24" stroke="var(--edge)" stroke-width="2"/>
+</svg>
