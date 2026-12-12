@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="48" role="img" aria-label="Desktop on GitHub">
+  <style>
+    :root { --ink:#1f2937; --accent:#6247ad; --muted:#52627a }
+    @media (prefers-color-scheme:dark) {
+      :root { --ink:#edf2fc; --accent:#c7b6ff; --muted:#b4bfd3 }
+    }
+    text { font:600 16px "Segoe UI",Arial,sans-serif; fill:var(--ink) }
+    .detail { font:400 13px "Segoe UI",Arial,sans-serif; fill:var(--muted) }
+    .short, .mobile { display:none }
+    @media (max-width:360px) { .detail { display:none } }
+    @media (max-width:274px) {
+      .full { display:none }
+      .short { display:inline; font-size:14px; transform:translateY(-9px) }
+      .mobile { display:inline; font:400 12px "Segoe UI",Arial,sans-serif; fill:var(--muted) }
+      .icon { transform:translate(10px,15px) scale(.75) }
+    }
+    @media (max-width:177px) {
+      .icon { display:none }
+      .short { transform:translate(-24px,-9px); font-size:13px }
+      .mobile { transform:translateX(-24px); font-size:11.5px }
+      .chevron { transform:translateX(8px) }
+    }
+    @media (max-width:136px) { .short { font-size:12px; transform:translate(-28px,-9px) } .mobile { font-size:10px; transform:translateX(-28px) } .chevron { display:none } }
+  </style>
+  <rect x=".5" y="1" width="99.5%" height="45" rx="11" fill="var(--accent)" fill-opacity=".075" stroke="var(--accent)" stroke-opacity=".26"/>
+  <g fill="none" stroke="var(--accent)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <g class="icon" transform="translate(15 13) scale(.9)"><rect x="1.5" y="2.5" width="21" height="14.5" rx="2.5"/><path d="M12 17v4m-5 0h10"/></g>
+    <svg x="100%" overflow="visible"><path class="chevron" d="M-26 18l6 6-6 6"/></svg>
+  </g>
+  <text class="full" x="47" y="29">Desktop</text>
+  <text class="short" x="36" y="29">Desktop</text>
+  <text class="mobile" x="36" y="36">Win · Mac · Linux</text>
+  <text class="detail" x="100%" dx="-43" y="28" text-anchor="end">Windows · macOS · Linux</text>
+</svg>
